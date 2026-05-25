@@ -7,4 +7,13 @@ wheels/
 *.egg-info
 
 # Virtual environments
-.venv
+.venv/
+
+# Environment variables
+.env
+
+# PDF reports
+research_report.pdf
+
+# Mac files
+.DS_Store
